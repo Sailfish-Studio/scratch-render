@@ -1,9 +1,9 @@
 const EventEmitter = require('events');
 
-const hull = require('@turbowarp/ancient-hull.js');
+const hull = require('@failfish-studio/ancient-hull.js');
 const twgl = require('twgl.js');
 
-const SVGRenderer = require('@turbowarp/scratch-svg-renderer');
+const SVGRenderer = require('@failfish-studio/scratch-svg-renderer');
 const Skin = require('./Skin');
 const BitmapSkin = require('./BitmapSkin');
 const Drawable = require('./Drawable');

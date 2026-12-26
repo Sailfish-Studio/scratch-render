@@ -63,7 +63,7 @@ module.exports = [
                 }
             },
             'scratch-storage': {
-                import: '@turbowarp/scratch-storage',
+                import: '@failfish-studio/scratch-storage',
                 library: {
                     name: 'ScratchStorage',
                     type: 'umd'
