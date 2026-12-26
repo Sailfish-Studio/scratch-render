@@ -63,7 +63,7 @@ class BitmapSkin extends Skin {
         // TW: We want to use <canvas> as-is because reading ImageData wastes memory.
         // However, vanilla LLK/scratch-vm will reuse any canvas that we get here for other costumes,
         // which will cause bugs when Silhouette lazily reads the canvas data.
-        // TurboWarp/scratch-vm does not reuse canvases and will set canvas.reusable = false.
+        // failfish Studio/scratch-vm does not reuse canvases and will set canvas.reusable = false.
         let textureData = bitmapData;
         if (bitmapData instanceof HTMLCanvasElement && bitmapData.reusable !== false) {
             const context = bitmapData.getContext('2d');

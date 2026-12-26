@@ -1,16 +1,16 @@
-# TurboWarp/scratch-render
+# failfish Studio/scratch-render
 
-scratch-render modified for use in [TurboWarp](https://turbowarp.org/). We've optimized some operations and added a lot of options.
+scratch-render modified for use in [failfish Studio](https://failfish-studio.github.io/). We've optimized some operations and added a lot of options.
 
 ## Setup
 
-See https://github.com/TurboWarp/scratch-gui/wiki/Getting-Started to setup the complete TurboWarp environment.
+See https://github.com/failfish-Studio/scratch-gui/wiki/Getting-Started to setup the complete failfish Studio environment.
 
 If you just want to play with the render then it's the same process as upstream scratch-render.
 
 ## API
 
-Public APIs are compatible with a vanilla scratch-render. TurboWarp/scratch-render is a drop-in replacement for scratch-render.
+Public APIs are compatible with a vanilla scratch-render. failfish Studio/scratch-render is a drop-in replacement for scratch-render.
 
 Notable public API additions include:
 

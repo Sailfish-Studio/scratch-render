@@ -1,13 +1,13 @@
 {
-  "name": "scratch-render",
+  "name": "@failfish-studio/scratch-render",
   "version": "0.1.0",
   "description": "WebGL Renderer for Scratch 3.0",
   "author": "Massachusetts Institute of Technology",
   "license": "MPL-2.0",
-  "homepage": "https://github.com/LLK/scratch-render#readme",
+  "homepage": "https://failfish-studio.github.io/scratch-render",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/LLK/scratch-render.git"
+    "url": "https://github.com/failfish-Studio/scratch-render.git"
   },
   "main": "./src/index.js",
   "files": [
@@ -25,14 +25,14 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@turbowarp/scratch-storage": "github:TurboWarp/scratch-storage#develop",
+    "@turbowarp/scratch-storage": "github:failfish Studio/scratch-storage#develop",
     "copy-webpack-plugin": "^14.0.0",
     "docdash": "2.0.2",
     "eslint": "10.17.0",
     "globals": "17.15.0",
     "jsdoc": "4.0.5",
     "playwright": "1.66.1",
-    "scratch-vm": "github:TurboWarp/scratch-vm#develop",
+    "scratch-vm": "github:failfish Studio/scratch-vm#develop",
     "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.4.1"
